@@ -1,0 +1,26 @@
+{
+  "id": "com.gravitydock.shell",
+  "name": "Shell",
+  "version": "1.0.0",
+  "description": "Composable shell execution, parameterized scripts, environment contexts, and live terminal streaming.",
+  "main": "dist/index.js",
+  "permissions": [
+    "shell:exec",
+    "fs:read",
+    "fs:write",
+    "fs:manage",
+    "fs:delete"
+  ],
+  "ioTypes": [
+    {
+      "id": "shell:env",
+      "label": "Shell Env",
+      "color": "amber-400"
+    },
+    {
+      "id": "shell:terminal",
+      "label": "Terminal Output",
+      "color": "emerald-400"
+    }
+  ]
+}
