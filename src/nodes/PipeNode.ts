@@ -23,7 +23,7 @@ export class PipeNode extends ExecuteNode {
         { name: 'exitCode', outputType: 'core:number' },
         { name: 'success', outputType: 'core:boolean' },
         { name: 'durationMs', outputType: 'core:number' },
-        { name: 'Terminal', outputType: 'shell:terminal' },
+        { name: 'Terminal', outputType: 'core:terminal' },
     ];
     readonly properties = [
         {
@@ -57,7 +57,7 @@ export class PipeNode extends ExecuteNode {
                 exitCode: 1,
                 success: false,
                 durationMs: 0,
-                Terminal: { type: 'shell:terminal', chunks: [], command: '', running: false, exitCode: 1, durationMs: 0 },
+                Terminal: { type: 'core:terminal', chunks: [], command: '', running: false, exitCode: 1, durationMs: 0 },
             };
         }
 
@@ -110,7 +110,7 @@ export class PipeNode extends ExecuteNode {
                     success: false,
                     durationMs: step1.result.durationMs,
                     Terminal: {
-                        type: 'shell:terminal',
+                        type: 'core:terminal',
                         chunks,
                         command: `${cmd1} | ${cmd2}`,
                         cwd,
@@ -132,7 +132,7 @@ export class PipeNode extends ExecuteNode {
                 success: step2.result.success,
                 durationMs: totalDuration,
                 Terminal: {
-                    type: 'shell:terminal',
+                    type: 'core:terminal',
                     chunks,
                     command: `${cmd1} | ${cmd2}`,
                     cwd,

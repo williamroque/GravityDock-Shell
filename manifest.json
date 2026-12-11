@@ -16,11 +16,6 @@
       "id": "shell:env",
       "label": "Shell Env",
       "color": "amber-400"
-    },
-    {
-      "id": "shell:terminal",
-      "label": "Terminal Output",
-      "color": "emerald-400"
     }
   ]
 }

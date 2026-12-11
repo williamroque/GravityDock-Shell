@@ -31,7 +31,7 @@ export class RunNode extends ExecuteNode {
         { name: 'exitCode', outputType: 'core:number' },
         { name: 'success', outputType: 'core:boolean' },
         { name: 'durationMs', outputType: 'core:number' },
-        { name: 'Terminal', outputType: 'shell:terminal' },
+        { name: 'Terminal', outputType: 'core:terminal' },
     ];
     readonly properties = [
         {
@@ -79,7 +79,7 @@ export class RunNode extends ExecuteNode {
                 exitCode: 0,
                 success: true,
                 durationMs: 0,
-                Terminal: { type: 'shell:terminal', chunks: [], command: '', running: false, exitCode: 0, durationMs: 0 },
+                Terminal: { type: 'core:terminal', chunks: [], command: '', running: false, exitCode: 0, durationMs: 0 },
             };
         }
 
@@ -183,7 +183,7 @@ export class RunNode extends ExecuteNode {
             });
 
             const terminal = {
-                type: 'shell:terminal',
+                type: 'core:terminal',
                 chunks,
                 command: displayCommand,
                 cwd,
