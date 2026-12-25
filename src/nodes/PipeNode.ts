@@ -9,6 +9,7 @@ export class PipeNode extends ExecuteNode {
     readonly category = { name: 'Shell', accent: 'emerald-500' } as any;
     readonly typeId = 'shell-pipe';
     readonly displayName = 'Pipe';
+    readonly description = 'Pipes stdout from one shell command into stdin of a second command and returns combined execution results and terminal output.';
     readonly visible = true;
     readonly previewable = true;
     readonly inputs = [

@@ -19,6 +19,7 @@ export class RunNode extends ExecuteNode {
     readonly category = { name: 'Shell', accent: 'emerald-500' } as any;
     readonly typeId = 'shell-run';
     readonly displayName = 'Run';
+    readonly description = 'Executes a shell or direct command with optional placeholder inputs, outputs, stdin, and environment settings.';
     readonly visible = true;
     readonly previewable = true;
     readonly inputs = [

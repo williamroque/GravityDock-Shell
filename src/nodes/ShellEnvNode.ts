@@ -12,6 +12,7 @@ export class ShellEnvNode extends BaseNode {
     readonly category = { name: 'Shell', accent: 'amber-500' } as any;
     readonly typeId = 'shell-env';
     readonly displayName = 'Shell Env';
+    readonly description = 'Builds a reusable shell environment object with working directory, Python interpreter, and merged environment variables.';
     readonly visible = true;
     readonly inputs = [
         { name: 'CWD', acceptsType: ['core:path', 'core:string'] },
